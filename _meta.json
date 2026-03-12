@@ -1,0 +1,8 @@
+{
+  "name": "academic-pdf-fetcher",
+  "version": "1.0.0",
+  "description": "Download academic papers PDF via SciHub",
+  "entry": "SKILL.md",
+  "tags": ["academic", "pdf", "scihub", "download"],
+  "author": "OpenClaw"
+}
